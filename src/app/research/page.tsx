@@ -47,6 +47,16 @@ export default function Research() {
               <p>{thread.description}</p>
               <div className="research-links">
                 {thread.link ? <a href={thread.link}>Read more</a> : null}
+                {thread.pdfLinks?.map((pdf) => (
+                  <a
+                    href={pdf.href}
+                    key={pdf.href}
+                    rel="noopener noreferrer"
+                    target="_blank"
+                  >
+                    {pdf.label} (PDF)
+                  </a>
+                ))}
                 <a href="#top">Back to top</a>
               </div>
             </div>

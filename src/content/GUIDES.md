@@ -26,11 +26,18 @@ Add an object to `research.ts` inside `threads`.
   image: "/images/research/example.jpg",
   imageAlt: "Plain-language description of the image",
   link: "https://example.com",
+  pdfLinks: [
+    { label: "Thesis", href: "/documents/thesis.pdf" },
+    { label: "GRFP Proposal", href: "/documents/grfp-proposal.pdf" },
+  ],
   imagePlacement: "left",
 },
 ```
 
-`image`, `imageAlt`, `link`, and `imagePlacement` are optional.
+`image`, `imageAlt`, `link`, `pdfLinks`, and `imagePlacement` are optional. Put
+PDFs in `public/` and use their public URL paths (for example,
+`/documents/thesis.pdf`). Each `pdfLinks` entry has a visible `label` and an
+`href`.
 
 ## Add Home Page Box
 

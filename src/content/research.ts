@@ -5,6 +5,10 @@ type ResearchThread = {
   image?: string;
   imageAlt?: string;
   link?: string;
+  pdfLinks?: {
+    label: string;
+    href: string;
+  }[];
   imagePlacement?: "left" | "right";
 };
 
@@ -41,6 +45,12 @@ export const researchContent: ResearchContent = {
       image: "/images/research/press-web25_exoplanet_populations.webp",
       imageAlt:
         "A dense star field used as a placeholder for lensing research.",
+      pdfLinks: [
+        {
+          label: "Thesis",
+          href: "https://drive.google.com/file/d/1xSdOe-y-4PGdmPX1Cs8H-iU3UzU8BcQp/view?usp=sharing",
+        },
+      ],
       imagePlacement: "left",
     },
     {
