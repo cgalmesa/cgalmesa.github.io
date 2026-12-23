@@ -26,20 +26,20 @@ export const homeContent: HomeContent = {
     kicker: "Carmen's Astrophysics Portfolio",
     title: "Carmen Galmes Altafulla's website.",
     description:
-      "This site is under construction, but the signal is already coming through: research notes, artwork, and contact coordinates for future collaborations.",
+      "",
   },
   sections: [
     {
       title: "About",
       kind: "text",
-      body: "I am an undergraduate student at the University of California, Santa Cruz, where I study exoplanet demographics and evolution. My research focuses on the formation and evolution of planetary systems, with a particular interest in the properties of exoplanets and their host stars. I am passionate about science communication and outreach, and I enjoy sharing my research with others through art and public speaking.",
+      body: "I am a recently graduated student from the University of California, Santa Cruz, where I studied exoplanet demographics and evolution. My research focuses on the formation and evolution of planetary systems, with a particular interest in the properties of exoplanets and their host stars. I am passionate about science communication and outreach, and I enjoy sharing my research with others through art and public speaking.",
     },
     {
       title: "",
       kind: "text",
       body: "",
       src: "/images/icons/aas2026.webp",
-      stamp: "Last updated: Stardate 2026.05",
+      stamp: "Last updated: Stardate 2026.12",
     }
   //   {
   //     title: "home 3",
