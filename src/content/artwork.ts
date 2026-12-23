@@ -26,6 +26,18 @@ export const artworkContent = {
           alt: "Artwork for Stargazing event",
         },
         {
+          title: "Artwork for UCSC Astrophysics major",
+          description: "Digital, 2026",
+          src: "/images/artwork/ASTR_UCSC_poster.jpg",
+          alt: "Artwork for UCSC Astrophysics major",
+        },
+        {
+          title: "Artwork for UCSC Physics major",
+          description: "Digital, 2026",
+          src: "/images/artwork/PHYS_UCSC_poster.jpg",
+          alt: "Artwork for UCSC Physics major",
+        },
+        {
           title: "Study of Saturn's surface",
           description: "Mixed media, 2025",
           src: "/images/artwork/study-of-saturn's-surface.jpg",
@@ -54,6 +66,12 @@ export const artworkContent = {
           alt: "Earth",
         },
         {
+          title: "Cease Your Investigations",
+          description: "Oil on canvas, 36 x 36 inches, 2026",
+          src: "/images/artwork/cease_your_investigations.jpg",
+          alt: "Cease Your Investigations",
+        },
+        {
           title: "you gotta do it",
           description: "acrylic on paper, 8 x 12 inches, 2025",
           src: "/images/artwork/you_gotta_do_it.png",
@@ -66,6 +84,12 @@ export const artworkContent = {
           src: "/images/artwork/Google_maps_dog.jpg",
           alt: "untitled",
         },
+        {
+          title: "Alien Cat",
+          description: "Oil on canvas, 20 x 20 inches, 2026",
+          src: "/images/artwork/alien_cat.jpg",
+          alt: "Alien Cat",
+        },
       ],
     },
     {
@@ -74,6 +98,18 @@ export const artworkContent = {
           title: "Selected sketchbook pages",
           description: "gouache on paper, 3 x 4 inches, 2024",
           src: "/images/artwork/sketchbook-pg.jpg",
+          alt: "Selected sketchbook pages",
+        },
+        {
+          title: "Selected sketchbook pages",
+          description: "gouache on paper, 3 x 4 inches, 2024",
+          src: "/images/artwork/out-hunting.jpg",
+          alt: "Selected sketchbook pages",
+        },
+        {
+          title: "Selected sketchbook pages",
+          description: "gouache on paper, 3 x 4 inches, 2024",
+          src: "/images/artwork/cameron-dallas.jpg",
           alt: "Selected sketchbook pages",
         },
       ],
