@@ -41,10 +41,10 @@ export const researchContent: ResearchContent = {
       id: "Exoplanet-Demographics",
       title: "Exoplanet Demographics",
       description:
-        "Analyzing the distribution and characteristics of planets orbiting stars beyond our solar system.",
+        "Since the discovery of the first exoplanet around a Sun-like star in 1995, the field of exoplanet research has exploded. This project investigates the demographics of Hot Jupiters using data from the Transiting Exoplanet Sky Survey (TESS) with a volume limited sample.",
       image: "/images/research/press-web25_exoplanet_populations.webp",
       imageAlt:
-        "A dense star field used as a placeholder for lensing research.",
+        "A visualization of exoplanet populations.",
       pdfLinks: [
         {
           label: "Thesis",

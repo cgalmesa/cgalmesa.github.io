@@ -59,12 +59,6 @@ export const artworkContent = {
           src: "/images/artwork/you_gotta_do_it.png",
           alt: "you gotta do it",
         },
-        {
-          title: "Still life with robot",
-          description: "acrylic on paper, 18 x 24 inches, 2025",
-          src: "/images/artwork/still_life2025.jpg",
-          alt: "Still life with robot",
-        },
         
         {
           title: "untitled",
