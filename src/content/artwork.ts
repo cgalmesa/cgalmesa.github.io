@@ -20,12 +20,6 @@ export const artworkContent = {
     {
       artworks: [
         {
-          title: "Artwork for Stargazing event",
-          description: "Digital, 2025",
-          src: "/images/artwork/stargazing-event.jpg",
-          alt: "Artwork for Stargazing event",
-        },
-        {
           title: "Artwork for UCSC Astrophysics major",
           description: "Digital, 2026",
           src: "/images/artwork/ASTR_UCSC_poster.jpg",
