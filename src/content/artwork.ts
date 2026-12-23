@@ -62,7 +62,7 @@ export const artworkContent = {
         {
           title: "Cease Your Investigations",
           description: "Oil on canvas, 36 x 36 inches, 2026",
-          src: "/images/artwork/cease_your_investigations.jpg",
+          src: "/images/artwork/cease-your-investigations.jpg",
           alt: "Cease Your Investigations",
         },
         {
